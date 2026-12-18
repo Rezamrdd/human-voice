@@ -1,0 +1,5 @@
+name: "human_voice"
+title: "Human Voice"
+description: "Write and rewrite captions, posts, emails and messages so they read like a person wrote them, by removing the known signs of AI writing instead of asking for a humanized tone."
+category: "Writing"
+include_in_prompt: true
